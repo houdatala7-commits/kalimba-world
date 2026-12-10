@@ -11,7 +11,7 @@ Site web vitrine sur le kalimba, réalisé en HTML/CSS.
 - Apprendre à jouer
 - Bienfaits et relaxation
 
-![Aperçu du site](apercu.png)
+![Aperçu du site](acc.png)
 
 
 ## Technologies
